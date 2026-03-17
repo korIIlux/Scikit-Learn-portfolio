@@ -1,0 +1,15 @@
+data:
+  raw_path: datasets/raw/telecom_churn.csv
+
+target:
+  column: Churn
+
+split:
+  random_state: 42
+  test_size: 0.2
+
+model:
+  random_state: 42
+
+artifacts:
+  model_path: artifacts/models/churn_model.pkl
