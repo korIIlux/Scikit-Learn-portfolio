@@ -1,0 +1,26 @@
+data:
+  input_path: "datasets/processed/online_retail_II_final.parquet"
+  features:
+    - Recency
+    - CancellationRatio
+    - ActiveMonths
+    - Monetary_log
+    - Frequency_log
+    - TotalItems_log
+    - UniqueProducts_log
+    - AvgBasketValue_log
+    - AvgItemsPerOrder_log
+
+model:
+  type: "AgglomerativeClustering"
+  n_clusters: 3
+  linkage: "average"
+
+scaler:
+  type: "StandardScaler"
+
+evaluation:
+  metrics: ["silhouette_score", "davies_bouldin_score", "calinski_harabasz_score"]
+
+artifacts:
+  model_path: artifacts/models/churn_model.pkl

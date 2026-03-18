@@ -2,8 +2,8 @@ import joblib
 
 from common.config import load_config
 from common.data_loader import load_data
-from common.metrics import evaluate_model
-from common.preprocessing import split_data
+from projects.churn_prediction.metrics import evaluate_model
+from projects.churn_prediction.preprocessing import split_data
 
 
 CONFIG_PATH_DATA = "projects/churn_prediction/config.yaml"

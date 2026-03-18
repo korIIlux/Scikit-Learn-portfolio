@@ -3,8 +3,8 @@ import joblib
 
 from common.config import load_config
 from common.data_loader import load_data
-from common.model_utils import tune_gradient_boosting
-from common.preprocessing import split_data
+from projects.churn_prediction.model_utils import tune_gradient_boosting
+from projects.churn_prediction.preprocessing import split_data
 
 CONFIG_PATH_DATA = "projects/churn_prediction/config.yaml"
 
