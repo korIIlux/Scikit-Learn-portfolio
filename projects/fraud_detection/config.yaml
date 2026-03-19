@@ -1,0 +1,14 @@
+data:
+  path: "datasets/processed/fraud_detection_processed.parquet"
+
+model:
+  random_state: 42
+  n_estimators: 50
+  max_depth: 10
+
+split:
+  test_size: 0.2
+
+artifacts:
+  model_path: artifacts/rf_pipeline.joblib
+  test_data_path: artifacts/test_split.joblib
