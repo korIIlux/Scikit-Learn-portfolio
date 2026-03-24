@@ -80,9 +80,9 @@ The model demonstrates strong fraud separation while preserving high recall.
 ---
 How to Run
 
-1. python train.py - Train model
-2. python evaluate.py - Evaluate model
-3. python inference.py - Run inference
+1. python -m projects.fraud_detection.train - Train model
+2. python -m projects.fraud_detection.evaluate - Evaluate model
+3. python -m projects.fraud_detection.inference - Run inference
 ___
 **Key Business Insight**
 

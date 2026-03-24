@@ -3,9 +3,9 @@ import pandas as pd
 from matplotlib import pyplot as plt
 from sklearn.inspection import permutation_importance
 
-model = joblib.load("artifacts/models/best_hist_gradient_boosting.pkl")
+model = joblib.load("../artifacts/models/best_hist_gradient_boosting.pkl")
 
-df = pd.read_csv("datasets/interim/melb_interim.csv")
+df = pd.read_csv("../datasets/interim/melb_interim.csv")
 
 X = df.drop(columns=["Price"])
 y = df["Price"]

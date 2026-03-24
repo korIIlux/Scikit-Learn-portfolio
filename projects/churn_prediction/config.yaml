@@ -1,5 +1,5 @@
 data:
-  raw_path: datasets/raw/telecom_churn.csv
+  df_path: projects/churn_prediction/datasets/raw/telecom_churn.csv
 
 target:
   column: Churn
@@ -12,4 +12,4 @@ model:
   random_state: 42
 
 artifacts:
-  model_path: artifacts/models/churn_model.pkl
+  model_path: projects/churn_prediction/artifacts/models/churn_model.pkl

@@ -4,14 +4,15 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.model_selection import train_test_split, StratifiedKFold, cross_validate
 from sklearn.pipeline import Pipeline
 
-from common.config import load_config
+from common.config import load_config, build_paths
 from projects.fraud_detection.preprocess import build_tree_preprocessor
 
 CONFIG_PATH_DATA = "projects/fraud_detection/config.yaml"
 
 def main():
     config = load_config(CONFIG_PATH_DATA)
-    df = pd.read_parquet(config["data"]["path"])
+    df_path, model_path = build_paths(config)
+    df = pd.read_parquet(df_path)
 
     X = df.drop(columns="isFraud")
     y = df["isFraud"]
@@ -61,8 +62,10 @@ def main():
 
     pipeline.fit(X_train, y_train)
 
-    joblib.dump(pipeline, config["artifacts"]["model_path"])
+    joblib.dump(pipeline, model_path)
     joblib.dump((X_test, y_test), config["artifacts"]["test_data_path"])
+
+    print("\nPipeline saved")
 
 
 if __name__ == "__main__":

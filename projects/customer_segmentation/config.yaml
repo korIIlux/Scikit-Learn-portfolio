@@ -1,5 +1,5 @@
 data:
-  input_path: "datasets/processed/online_retail_II_final.parquet"
+  df_path: projects/customer_segmentation/datasets/processed/online_retail_II_final.parquet
   features:
     - Recency
     - CancellationRatio
@@ -19,8 +19,10 @@ model:
 scaler:
   type: "StandardScaler"
 
+engine: pyarrow
+
 evaluation:
   metrics: ["silhouette_score", "davies_bouldin_score", "calinski_harabasz_score"]
 
 artifacts:
-  model_path: artifacts/models/churn_model.pkl
+  model_path: projects/customer_segmentation/artifacts/models/churn_model.pkl

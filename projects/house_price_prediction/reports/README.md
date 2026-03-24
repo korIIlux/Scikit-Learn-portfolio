@@ -86,8 +86,8 @@ Final selected model: HistGradientBoostingRegressor
 
 Main Metrics:
 1. RMSE = 250797
-2. MAE = 159642
-3. R2 = 0.842
+2. MAE = 160306
+3. R2 = 0.84
 
 The final model demonstrates strong nonlinear price estimation performance.
 
@@ -95,11 +95,9 @@ The final model demonstrates strong nonlinear price estimation performance.
 
 **How to Run**
 
-1. python baseline.py - Run baseline model comparison
-2. python cross_validation.py - Run model stability check
-3. python tuning.py - Tune and save best model
-4. python evaluate.py - Evaluate saved model
-5. python inference.py - Run inference
+1. python -m projects.house_price_prediction.train
+2. python -m projects.house_price_prediction.evaluate
+3. python -m projects.house_price_prediction.inference
 
 ---
 
@@ -107,10 +105,10 @@ The final model demonstrates strong nonlinear price estimation performance.
 
 The strongest house price drivers are:
 
-1. Building area
-2. Room Count
-3. Bathroom count
-4. distance to CBD
-5. geographic location
+1. Distance to CBD
+2. Region
+3. geographic location
+4. Room count
+5. Bathroom count
 
 These signals confirm that both physical structure and location dominate market pricing.

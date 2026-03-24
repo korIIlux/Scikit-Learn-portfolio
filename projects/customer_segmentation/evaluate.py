@@ -1,16 +1,17 @@
 import joblib
 import pandas as pd
 
-from common.config import load_config
+from common.config import load_config, build_paths
 from projects.customer_segmentation.metrics import evaluate_clustering
 
 CONFIG_PATH_DATA = "projects/customer_segmentation/config.yaml"
-
 config = load_config(CONFIG_PATH_DATA)
 
-X = pd.read_parquet(config["data"]["input_path"])
+df_path, model_path = build_paths(config)
 
-pipeline = joblib.load(config["artifacts"]["model_path"])
+X = pd.read_parquet(df_path, engine=config["engine"])
+
+pipeline = joblib.load(model_path)
 pipeline.fit(X)
 
 labels = pipeline.named_steps["model"].labels_

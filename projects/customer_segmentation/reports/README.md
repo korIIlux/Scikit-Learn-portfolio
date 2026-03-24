@@ -67,8 +67,8 @@ Cluster characteristics:
 
 **How to Run**
 
-1. python train.py – train pipeline and save model  
-2. python evaluate.py – evaluate clustering, calculate metrics, and generate cluster profiling
+1. python -m projects.customer_segmentation.train – train pipeline and save model  
+2. python -m projects.customer_segmentation.evaluate – evaluate clustering, calculate metrics, and generate cluster profiling
 
 ---
 

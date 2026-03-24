@@ -55,15 +55,15 @@ Final selected model: Gradient Boosting Classifier
 ---
 **Final Performance**
 
-Main Metric: _ROC-AUC ≈ 0.9_
+Main Metric: _ROC-AUC ≈ 0.86_
 
 ---
 
 **How to run**
 
-1. python train.py (Train model)
-2. python evaluate.py (Evaluate model)
-3. python inference.py (Run inference)
+1. python -m projects.churn_prediction.train (Train model)
+2. python -m projects.churn_prediction.evaluate (Evaluate model)
+3. python -m projects.churn_prediction.inference (Run inference)
 
 ---
 

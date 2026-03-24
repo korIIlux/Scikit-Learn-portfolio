@@ -33,8 +33,7 @@ def build_tree_preprocessor():
     return ColumnTransformer(
         transformers=[
             ("num", "passthrough", numeric_features),
-            ("cat", OneHotEncoder(handle_unknown="ignore"),
-             categorical_features),
+            ("cat", OneHotEncoder(handle_unknown="ignore"), categorical_features),
             ("bin", "passthrough", binary_features),
         ]
     )
@@ -44,8 +43,7 @@ def build_linear_preprocessor():
     return ColumnTransformer(
         transformers=[
             ("num", StandardScaler(), numeric_features),
-            ("cat", OneHotEncoder(handle_unknown="ignore"),
-             categorical_features),
+            ("cat", OneHotEncoder(handle_unknown="ignore"), categorical_features),
             ("bin", "passthrough", binary_features),
         ]
     )

@@ -1,0 +1,13 @@
+data:
+  df_path: projects/house_price_prediction/datasets/interim/melb_interim.csv
+
+params:
+  test_size: 0.2
+  random_state: 42
+  cv: 5
+
+artifacts:
+  model_path: projects/house_price_prediction/artifacts/models/best_hist_gradient_boosting.pkl
+
+reports:
+  baseline_result_path: projects/house_price_prediction/reports/baseline_results.csv

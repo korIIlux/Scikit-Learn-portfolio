@@ -1,5 +1,5 @@
 data:
-  path: "datasets/processed/fraud_detection_processed.parquet"
+  df_path: projects/fraud_detection/datasets/processed/fraud_detection_processed.parquet
 
 model:
   random_state: 42
@@ -10,5 +10,5 @@ split:
   test_size: 0.2
 
 artifacts:
-  model_path: artifacts/rf_pipeline.joblib
-  test_data_path: artifacts/test_split.joblib
+  model_path: projects/fraud_detection/artifacts/rf_pipeline.joblib
+  test_data_path: projects/fraud_detection/artifacts/test_split.joblib

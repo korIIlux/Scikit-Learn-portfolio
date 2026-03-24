@@ -1,0 +1,39 @@
+data:
+  df_path: "datasets/processed/spotify_dataset_pr.parquet"
+
+columns:
+  feature_cols:
+    - popularity
+    - duration_ms
+    - explicit
+    - danceability
+    - energy
+    - key
+    - loudness
+    - mode
+    - speechiness
+    - acousticness
+    - instrumentalness
+    - liveness
+    - valence
+    - tempo
+    - time_signature
+
+  genre_col:
+    - track_genre
+
+  meta_cols:
+    - track_id
+    - track_name
+    - artists
+    - album_name
+
+artifacts:
+  preprocessor_path: "artifacts/preprocessors/preprocessor.pkl"
+  baseline_model_path: "artifacts/models/knn_baseline.pkl"
+  metrics_path: "artifacts/metrics/metrics.yaml"
+  tuned_model_path: "artifacts/models/knn_tuned.pkl"
+
+reports:
+  feature_importance_path: "reports/feature_importance.png"
+  feature_importance_csv: "reports/feature_importance.csv"
