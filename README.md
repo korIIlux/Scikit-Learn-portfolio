@@ -1,4 +1,4 @@
-**Scikit-Lean Portfolio**
+**Scikit-Learn Portfolio**
 
 5 applied machine learning projects. 5 different business problems. Same principle: clean pipelines, reproducible logic, readable code.
 
