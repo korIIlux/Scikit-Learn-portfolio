@@ -76,9 +76,9 @@ Every project follow roughly the same structure:
 **Tech Stack**
 
 1. Python
-2. Pandas
-3. NumPy
-4. scikit-learn
+2. scikit-learn
+3. Pandas
+4. NumPy
 5. matplotlib
 6. YAML-based configs
 
@@ -101,3 +101,13 @@ You can enter any project and run it directly.
 Example: _python -m projects.house_price_prediction.train_
 
 ---
+
+**Field Notes**
+
+A lot of useful machine learning still happens far away from hype.
+
+No GPUs, No giant models, No magic
+
+Just clean data, clear business, honest validation and enough curiosity to ask thy the model behaves the way it does.
+
+This discipline usually scales better than excitement.
